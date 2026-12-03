@@ -1,5 +1,9 @@
+@import "@fontsource-variable/dm-sans";
+@import "@fontsource-variable/montserrat";
+
 :root {
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --display-font: "Montserrat Variable", system-ui, sans-serif;
+  font-family: "DM Sans Variable", var(--display-font);
   color: #17233a;
   background: #f7f9fd;
   font-synthesis: none;
@@ -31,12 +35,12 @@ button { cursor: pointer; }
 .app {
   min-height: 100dvh;
 }
-.app-header { max-width: 1188px; min-height: 68px; margin-inline: auto; display: flex; align-items: center; gap: 10px; padding: 0 24px; color: var(--action); }
-.logo { width: 31px; height: 31px; display: grid; place-items: center; border-radius: 50%; background: var(--blue); color: white; font-weight: 700; }
-.brand { font-size: 20px; font-weight: 650; letter-spacing: -.035em; }
+.app-header { max-width: 1188px; min-height: 68px; margin-inline: auto; display: flex; align-items: center; gap: 5px; padding: 0 24px; color: #305dd7; }
+.logo { display: block; flex: none; }
+.brand { font: 650 21px/1 var(--display-font); letter-spacing: -.055em; }
 .app-main { max-width: 928px; margin: auto; padding: clamp(48px, 9vw, 120px) 24px 64px; }
 .page-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 23px; margin-bottom: 35px; }
-h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.06; font-weight: 500; letter-spacing: -.06em; margin: 0 0 13px; }
+h1 { font: 400 clamp(38px, 5.6vw, 68px)/1.12 var(--display-font); letter-spacing: -.055em; margin: 0 0 13px; }
 .subtitle { color: var(--muted); margin: 0; font-size: 15px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 10px 19px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: #273854; font-weight: 600; white-space: nowrap; }
 .button:hover { background: #edf3ff; }

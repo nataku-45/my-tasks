@@ -117,7 +117,7 @@ function App() {
   const visible = matchingTasks(tasks, query, filter)
   const create = (event: ButtonClick) => open({ kind: 'create' }, event)
   return <div className="app">
-    <header className="app-header"><span className="logo" aria-hidden="true">✓</span><span className="brand">Мои задачи</span></header>
+    <header className="app-header"><img className="logo" src="/mark.svg" alt="" width="34" height="34" /><span className="brand">Мои задачи</span></header>
     <main className="app-main">
       <div className="page-head">
         <div><h1>Мои задачи</h1><p className="subtitle" aria-live="polite">Всего: {tasks.length} · Выполнено: {tasks.filter(task => task.done).length}</p></div>
